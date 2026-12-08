@@ -8,15 +8,15 @@
         },
         {
           "path": "/golems/bundles/generated/performance-1.21.11-fabric.mrpack",
-          "sha1": "daf53a26a48fc973301e01fb620439003bf222a8"
+          "sha1": "c588eea2aced60b9b7f86c2599302418a193930c"
         },
         {
           "path": "/golems/bundles/generated/qol-1.21.11-fabric.mrpack",
-          "sha1": "c91337f4fa92854027f7b17b59a5fb39f545e161"
+          "sha1": "71ea01a7095791603272d07e8f7d6e38a30a378a"
         },
         {
           "path": "/golems/bundles/generated/utility-1.21.11-fabric.mrpack",
-          "sha1": "602e4e7eb60c3eee24bf747fb0ac623b1fc464a3"
+          "sha1": "4ebfb04adf04287631a56cca0804c18b72c99abf"
         }
       ]
     }
