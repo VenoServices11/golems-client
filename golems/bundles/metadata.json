@@ -4,19 +4,19 @@
       "fabric": [
         {
           "path": "/golems/bundles/generated/hud-1.21.11-fabric.mrpack",
-          "sha1": "ddb16f394a1516b2cbf7b5249f46650476f4a49d"
+          "sha1": "4490bb31a4226480a9119856a6e90d53069422d8"
         },
         {
           "path": "/golems/bundles/generated/performance-1.21.11-fabric.mrpack",
-          "sha1": "cb54865f0632a1420d34be308feffa5cd4bd5d68"
+          "sha1": "f787d34b5d78f20dd8814bad6417c0b969e3a580"
         },
         {
           "path": "/golems/bundles/generated/qol-1.21.11-fabric.mrpack",
-          "sha1": "f9f2d143d47947cee4bab2d15bde9fc5aa16b279"
+          "sha1": "59c80da89764e4ee6eb194384f54d616d8cd1fe2"
         },
         {
           "path": "/golems/bundles/generated/utility-1.21.11-fabric.mrpack",
-          "sha1": "f028db048b9bf8da2956458643aecf8f06136df3"
+          "sha1": "3da17b1f6b013721e6d914d50a410f77758661ca"
         }
       ]
     }
