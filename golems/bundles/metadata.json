@@ -12,11 +12,11 @@
         },
         {
           "path": "/golems/bundles/generated/qol-1.21.11-fabric.mrpack",
-          "sha1": "9f683275173327cf6e3bab11c66f60fb50c1a780"
+          "sha1": "63d6b0cf33122bcf24c726decfd53ce61352cf7f"
         },
         {
           "path": "/golems/bundles/generated/utility-1.21.11-fabric.mrpack",
-          "sha1": "2d101a56c988ffefc0d0a8a9750f250b359a6c30"
+          "sha1": "70060d1cb0180b09814eb39cf553238b7624fed5"
         }
       ]
     }
