@@ -4,7 +4,7 @@
       "fabric": [
         {
           "path": "/golems/bundles/generated/hud-1.21.11-fabric.mrpack",
-          "sha1": "821b431d6f85b5bb486715961477fbfcc221cfd4"
+          "sha1": "1d15f04daf44ff407f80d6ff2395f9ccce9ee0ec"
         },
         {
           "path": "/golems/bundles/generated/performance-1.21.11-fabric.mrpack",
@@ -12,11 +12,11 @@
         },
         {
           "path": "/golems/bundles/generated/qol-1.21.11-fabric.mrpack",
-          "sha1": "63d6b0cf33122bcf24c726decfd53ce61352cf7f"
+          "sha1": "d61bca10197ebb53a36fdf2a08d509b856785210"
         },
         {
           "path": "/golems/bundles/generated/utility-1.21.11-fabric.mrpack",
-          "sha1": "70060d1cb0180b09814eb39cf553238b7624fed5"
+          "sha1": "b5aaf8f24530a99c0a4604fd595b0ddd723348c4"
         }
       ]
     }
